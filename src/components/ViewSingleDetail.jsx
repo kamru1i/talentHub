@@ -1,48 +1,57 @@
-import React from "react";
 import ViewSingleDetailsCard from "./ViewSingleDetailsCard";
 
-const ViewSingleDetail = ({ singleJobDetail, handleApplyNow }) => {
+const ViewSingleDetail = ({ singleJobDetail, handleApplyNow, applied }) => {
   const {
     jobDescription,
     jobResponsibility,
     educationalRequirements,
     experience,
   } = singleJobDetail;
+
   return (
-    <div className="lg:flex gap-6 justify-between px-8 lg:px-40 mt-28">
-      <div className="text-left w-full lg:w-8/12">
-        <p className="font-medium text-base text-gray-500 leading-loose mb-6">
-          <span className="font-extrabold text-base text-gray-900">
-            Job Description:
-          </span>
-          <span> {jobDescription}</span>
-        </p>
-        <p className="font-medium text-base text-gray-500 leading-loose mb-6">
-          <span className="font-extrabold text-base text-gray-900">
-            Job Responsibility:
-          </span>
-          <span> {jobResponsibility}</span>
-        </p>
-        <p className="font-medium text-base text-gray-500 leading-loose mb-6">
-          <span className="font-extrabold text-base text-gray-900 mb-4">
-            Educational Requirements:
-          </span>
-          <br />
-          {educationalRequirements}
-        </p>
-        <p className="font-medium text-base text-gray-500 leading-loose mb-6">
-          <span className="font-extrabold text-base text-gray-900 mb-4">
-            Experiences:
-          </span>
-          <br />
-          {experience}
-        </p>
+    <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 my-16 lg:my-24 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+      <div className="lg:col-span-8 text-left space-y-8">
+        <div>
+          <h2 className="font-extrabold text-lg text-gray-900 mb-2">
+            Job Description
+          </h2>
+          <p className="text-base text-gray-600 leading-relaxed">
+            {jobDescription}
+          </p>
+        </div>
+
+        <div>
+          <h2 className="font-extrabold text-lg text-gray-900 mb-2">
+            Job Responsibility
+          </h2>
+          <p className="text-base text-gray-600 leading-relaxed">
+            {jobResponsibility}
+          </p>
+        </div>
+
+        <div>
+          <h2 className="font-extrabold text-lg text-gray-900 mb-2">
+            Educational Requirements
+          </h2>
+          <p className="text-base text-gray-600 leading-relaxed">
+            {educationalRequirements}
+          </p>
+        </div>
+
+        <div>
+          <h2 className="font-extrabold text-lg text-gray-900 mb-2">
+            Experiences
+          </h2>
+          <p className="text-base text-gray-600 leading-relaxed">{experience}</p>
+        </div>
       </div>
-      <div className="w-full lg:w-4/12">
+
+      <div className="lg:col-span-4">
         <ViewSingleDetailsCard
           singleJobDetail={singleJobDetail}
           handleApplyNow={handleApplyNow}
-        ></ViewSingleDetailsCard>
+          applied={applied}
+        />
       </div>
     </div>
   );

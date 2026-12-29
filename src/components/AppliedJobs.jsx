@@ -1,108 +1,163 @@
-import React, { useEffect, useState } from "react";
-import { useLoaderData } from "react-router-dom";
-import { getAppliedJob } from "../utilities/fakedb";
-import AppliedJobsCard from "./AppliedJobsCard";
+import { useEffect, useRef, useState } from "react";
+import { Link, useLoaderData } from "react-router-dom";
 import { ChevronDownIcon } from "@heroicons/react/24/solid";
-import FilteredAppliedJobsCard from "./FilteredAppliedJobsCard";
+import { getAppliedJob, removeFromDb } from "../utilities/fakedb";
+import AppliedJobsCard from "./AppliedJobsCard";
+
+const FILTER_OPTIONS = ["All", "Remote", "Onsite"];
 
 const AppliedJobs = () => {
   const jobsData = useLoaderData();
   const [appliedData, setAppliedData] = useState([]);
-  const [sortBy, setSortBy] = useState(false);
-  const [filteredJobs, setFilteredJobs] = useState([]);
-  const [showFilterJob, setShowFilterJob] = useState(false);
-  let newJobsDataArray = [];
+  const [filterStatus, setFilterStatus] = useState("All");
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const dropdownRef = useRef(null);
 
   useEffect(() => {
-    const appliedJobsData = getAppliedJob();
+    const storedJobs = getAppliedJob();
+    const matchedJobs = jobsData.filter((job) => Boolean(storedJobs[job.id]));
+    setAppliedData(matchedJobs);
+  }, [jobsData]);
 
-    for (const id in appliedJobsData) {
-      const filteredJobData = jobsData.filter(
-        (singleJobData) => singleJobData.id === id
-      );
-      newJobsDataArray.push(...filteredJobData);
-    }
-    setAppliedData(newJobsDataArray);
-    console.log(appliedData);
-  }, []);
+  useEffect(() => {
+    if (!dropdownOpen) return;
 
-  const handleSortBy = (jobStatus) => {
-    setSortBy(true);
-    if (jobStatus === "Remote") {
-      const remoteJobArray = appliedData.filter(
-        (jobData) => jobData.jobStatus === jobStatus
-      );
-      setFilteredJobs(remoteJobArray);
-      setShowFilterJob(true);
-      setSortBy(false);
-    } else if (jobStatus === "Onsite") {
-      const onsiteJobArray = appliedData.filter(
-        (jobData) => jobData.jobStatus === jobStatus
-      );
-      setFilteredJobs(onsiteJobArray);
-      setShowFilterJob(true);
-      setSortBy(false);
-    } else if (jobStatus === "All") {
-      setShowFilterJob(false);
-      setSortBy(false);
+    const handleClickOutside = (event) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
+        setDropdownOpen(false);
+      }
+    };
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") {
+        setDropdownOpen(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [dropdownOpen]);
+
+  const displayedJobs =
+    filterStatus === "All"
+      ? appliedData
+      : appliedData.filter((job) => job.jobStatus === filterStatus);
+
+  const handleSelectFilter = (status) => {
+    setFilterStatus(status);
+    setDropdownOpen(false);
+  };
+
+  const handleRemoveJob = (id) => {
+    if (removeFromDb(id)) {
+      setAppliedData((prev) => prev.filter((job) => job.id !== id));
     }
   };
 
   return (
-    <div className="text-center mb-28">
-      <h2 className="font-extrabold text-3xl pb-28 bg-purple-50">
-        Applied Jobs
-      </h2>
-      <div className="mt-32  px-40 text-right flex flex-col relative">
-        <div>
-          <button
-            onClick={handleSortBy}
-            className=" py-5 px-6 bg-gray-100  rounded-lg font-semibold text-xl inline-flex gap-2 items-center "
-          >
-            Filter By
-            <ChevronDownIcon className="h-6 w-6 " />
-          </button>
+    <section className="mb-20 lg:mb-28">
+      <div className="bg-purple-50 py-14 lg:py-20 px-6 text-center">
+        <h1 className="font-extrabold text-3xl sm:text-4xl text-gray-900">
+          Applied Jobs
+        </h1>
+      </div>
 
-          {sortBy && (
-            <div className="flex flex-col pb-3 absolute top-14 right-40 rounded-lg  rounded-t-none  bg-gray-100">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 mt-12 lg:mt-16">
+        {appliedData.length > 0 && (
+          <div className="flex justify-end mb-8">
+            <div className="relative" ref={dropdownRef}>
               <button
-                onClick={() => handleSortBy("All")}
-                className="py-1 px-10  font-semibold text-xl hover:bg-purple-200 hover:rounded-full"
+                type="button"
+                onClick={() => setDropdownOpen((prev) => !prev)}
+                aria-haspopup="listbox"
+                aria-expanded={dropdownOpen}
+                className="py-3 px-5 bg-gray-100 hover:bg-gray-200 border border-gray-200 rounded-lg font-semibold text-base text-gray-800 inline-flex gap-2 items-center transition-colors"
               >
-                All
+                <span>Filter By: {filterStatus}</span>
+                <ChevronDownIcon
+                  className={`h-5 w-5 transition-transform ${
+                    dropdownOpen ? "rotate-180" : ""
+                  }`}
+                  aria-hidden="true"
+                />
               </button>
-              <button
-                onClick={() => handleSortBy("Remote")}
-                className="py-1 px-10  font-semibold text-xl hover:bg-purple-200 hover:rounded-full"
-              >
-                Remote
-              </button>
-              <button
-                onClick={() => handleSortBy("Onsite")}
-                className="py-1 px-11  font-semibold text-xl hover:bg-purple-200 hover:rounded-full"
-              >
-                Onsite
-              </button>
+
+              {dropdownOpen && (
+                <ul
+                  role="listbox"
+                  aria-label="Filter applied jobs by work mode"
+                  className="absolute right-0 mt-2 w-44 rounded-lg border border-gray-200 bg-white shadow-lg py-1.5 z-20"
+                >
+                  {FILTER_OPTIONS.map((option) => (
+                    <li key={option} role="option" aria-selected={filterStatus === option}>
+                      <button
+                        type="button"
+                        onClick={() => handleSelectFilter(option)}
+                        className={`w-full text-left px-4 py-2.5 text-sm font-semibold transition-colors ${
+                          filterStatus === option
+                            ? "bg-purple-50 text-purple-700"
+                            : "text-gray-700 hover:bg-gray-50"
+                        }`}
+                      >
+                        {option}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
-          )}
-        </div>
-      </div>
-      <div className="mt-10 px-40 ">
-        {showFilterJob
-          ? filteredJobs.map((singleFilteredJob) => (
-              <FilteredAppliedJobsCard
-                key={singleFilteredJob.id}
-                singleFilteredJob={singleFilteredJob}
-              ></FilteredAppliedJobsCard>
-            ))
-          : appliedData.map((singleAppliedData) => (
+          </div>
+        )}
+
+        {appliedData.length === 0 ? (
+          <div className="border border-dashed border-gray-300 rounded-2xl p-10 sm:p-16 text-center bg-gray-50/60">
+            <h2 className="font-extrabold text-2xl text-gray-900 mb-2">
+              No Applications Yet
+            </h2>
+            <p className="text-gray-600 mb-6 max-w-md mx-auto">
+              You haven&apos;t applied to any jobs yet. Explore featured
+              opportunities and apply to start tracking them here.
+            </p>
+            <Link
+              to="/#featured-jobs"
+              className="inline-flex items-center justify-center font-bold text-base text-white bg-purple-600 hover:bg-purple-700 py-3 px-6 rounded-lg transition-colors"
+            >
+              Explore Featured Jobs
+            </Link>
+          </div>
+        ) : displayedJobs.length === 0 ? (
+          <div className="border border-dashed border-gray-300 rounded-2xl p-10 sm:p-16 text-center bg-gray-50/60">
+            <h2 className="font-extrabold text-2xl text-gray-900 mb-2">
+              No {filterStatus} Jobs Found
+            </h2>
+            <p className="text-gray-600 mb-6">
+              No {filterStatus} jobs in your applications.
+            </p>
+            <button
+              type="button"
+              onClick={() => setFilterStatus("All")}
+              className="inline-flex items-center justify-center font-bold text-base text-purple-700 bg-purple-100 hover:bg-purple-200 py-3 px-6 rounded-lg transition-colors"
+            >
+              Show All Applications
+            </button>
+          </div>
+        ) : (
+          <div>
+            {displayedJobs.map((job) => (
               <AppliedJobsCard
-                key={singleAppliedData.id}
-                singleAppliedData={singleAppliedData}
-              ></AppliedJobsCard>
+                key={job.id}
+                singleAppliedData={job}
+                onRemove={handleRemoveJob}
+              />
             ))}
+          </div>
+        )}
       </div>
-    </div>
+    </section>
   );
 };
 

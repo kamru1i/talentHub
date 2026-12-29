@@ -20,7 +20,7 @@
     {
         "id": "2",
         "companyLogo": "https://i.ibb.co/JvSZWbb/netflix-4-1.png",
-        "jobTitle": " Data Scientist",
+        "jobTitle": "Data Scientist",
         "companyName" : "Netflix",
         "jobStatus" : "Onsite",
         "location" : "Mumbai, India",
@@ -74,7 +74,7 @@
     {
         "id": "5",
         "companyLogo": "https://i.ibb.co/xfN7SbR/airbnb-logo.jpg",
-        "jobTitle": "Data Specialist",
+        "jobTitle": "Guest Experience Specialist",
         "companyName" : "Airbnb",
         "jobStatus" : "Remote",
         "location" : "Rajshahi, Bangladesh",
@@ -82,7 +82,7 @@
         "salary" : "70K - 105K",
         "jobDescription" : "As an Airbnb Guest Experience Specialist, you will be responsible for providing exceptional customer service to guests who book accommodations through the Airbnb platform. You will play a crucial role in ensuring that guests have a seamless and enjoyable experience from booking to check-out. You will handle guest inquiries, resolve issues, and provide support to hosts, all while delivering a high level of service and professionalism. Airbnb is a global hospitality company, and we are looking for individuals who are customer-focused, detail-oriented, and skilled in communication to join our Guest Experience team.",
         "jobResponsibility" : "Respond to guest inquiries and provide support via phone, email, chat, or other communication channels in a prompt and courteous manner. Resolve guest issues and complaints, including booking modifications, cancellations, refunds, and disputes, with a focus on finding mutually beneficial solutions. Provide guidance and support to hosts on how to use the Airbnb platform, including listing management, pricing, reservations, and guest communication.",
-        "educationalRequirements" : "Bachelor's degree in Hospitality, Business, Communications, or a related field. Relevant work experience may be considered in lieu of a degree..",
+        "educationalRequirements" : "Bachelor's degree in Hospitality, Business, Communications, or a related field. Relevant work experience may be considered in lieu of a degree.",
         "experience" : "2-3 Years in this field.",
         "contactInformation" : {
             "phone" : "01850-12 34 56",

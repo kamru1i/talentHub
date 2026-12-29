@@ -1,14 +1,19 @@
-import React from "react";
-
 const JobCategoryCard = ({ jobDetails }) => {
   const { logo, categoryName, jobStatus } = jobDetails;
+
   return (
-    <div className="text-start px-16 py-10 bg-purple-50 ">
-      <div className="bg-purple-100 h-16 w-16 flex justify-center items-center rounded-lg mb-10">
-        <img className="h-10 w-10" src={logo} alt="job category logo" />
+    <div className="text-left p-8 rounded-xl bg-purple-50 border border-purple-100 hover:border-purple-200 transition-colors">
+      <div className="bg-purple-100 h-16 w-16 flex justify-center items-center rounded-lg mb-8">
+        <img
+          className="h-10 w-10 object-contain"
+          src={logo}
+          alt={`${categoryName} icon`}
+        />
       </div>
-      <h2 className="font-extrabold text-xl mb-2">{categoryName}</h2>
-      <p className="font-medium text-base text-gray-700">{jobStatus}</p>
+      <h3 className="font-extrabold text-xl text-gray-900 mb-2">
+        {categoryName}
+      </h3>
+      <p className="font-medium text-sm text-gray-600">{jobStatus}</p>
     </div>
   );
 };
