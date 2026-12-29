@@ -1,17 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TalentHub — Modern Career Portal</title>
     <meta
       name="description"
-      content="TalentHub — Explore featured career opportunities, manage your job applications, and track your career progress."
+      content="Discover curated roles, compare transparent salary insights, track your application pipeline, and manage saved opportunities in one modern React & TypeScript career portal."
     />
-    <title>TalentHub</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TalentHub" />
+    <meta property="og:title" content="TalentHub — Modern Career Portal" />
+    <meta
+      property="og:description"
+      content="Explore 14+ curated career roles with interactive search, job market analytics, application pipeline tracking, dark mode, and portable JSON backups."
+    />
+    <meta property="og:url" content="https://talenthub-careers.netlify.app/" />
+    <meta
+      property="og:image"
+      content="https://talenthub-careers.netlify.app/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TalentHub — Modern Career Portal" />
+    <meta
+      name="twitter:description"
+      content="Explore curated career opportunities, analyze salary trends, and manage your job application pipeline."
+    />
+    <meta
+      name="twitter:image"
+      content="https://talenthub-careers.netlify.app/og-image.png"
+    />
+    <meta name="theme-color" content="#7C3AED" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("talenthub:theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme =
+            stored === "dark" || stored === "light"
+              ? stored
+              : prefersDark
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.classList.toggle("dark", theme === "dark");
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

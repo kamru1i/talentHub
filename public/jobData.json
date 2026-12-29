@@ -1,112 +1,450 @@
 [
-    {
-        "id": "1",
-        "companyLogo": "https://i.ibb.co/wyMr143/google-1-1-1.png",
-        "jobTitle": "Software Engineer",
-        "companyName" : "Google LLC",
-        "jobStatus" : "Remote",
-        "location" : "Dhaka, Bangladesh",
-        "jobType" : "Full Time",
-        "salary" : "100K - 150K",
-        "jobDescription" : "As a Software Engineer at Google LLC, you will be part of a dynamic team of engineers, designers, and product managers working on cutting-edge technologies and products that shape the world's digital landscape. You will have the opportunity to work on a wide range of projects, from developing innovative software solutions to improving existing products used by billions of people worldwide. Google is a fast-paced and dynamic company, and we are looking for passionate and talented engineers who are eager to make a difference.",
-        "jobResponsibility" : "Collaborate with cross-functional teams, including product managers, designers, and other engineers, to develop high-quality software solutions. Design, develop, test, and deploy software applications and systems using various programming languages, frameworks, and tools. Write clean, efficient, and maintainable code that adheres to coding standards and best practices.",
-        "educationalRequirements" : "Bachelor's or Master's degree in Computer Science, Software Engineering, or a related field.",
-        "experience" : "2-3 Years in this field.",
-        "contactInformation" : {
-            "phone" : "01750-00 00 00",
-            "email" : "hr@google.com"
-        }
-    },
-    {
-        "id": "2",
-        "companyLogo": "https://i.ibb.co/JvSZWbb/netflix-4-1.png",
-        "jobTitle": "Data Scientist",
-        "companyName" : "Netflix",
-        "jobStatus" : "Onsite",
-        "location" : "Mumbai, India",
-        "jobType" : "Full Time",
-        "salary" : "70K - 120K",
-        "jobDescription" : "As a Data Scientist at Netflix Inc., you will play a critical role in shaping how we use data to drive decision-making and deliver personalized experiences to millions of subscribers worldwide. You will be part of a highly skilled team of data scientists, engineers, and product managers working on cutting-edge technologies and algorithms to analyze large datasets, develop insights, and build machine learning models to improve our recommendation systems, content selection, and user engagement. Netflix is a fast-paced and innovative company, and we are looking for talented and creative data scientists who are passionate about using data to make a difference in the entertainment industry.",
-        "jobResponsibility" : "Collaborate with cross-functional teams, including product managers, data engineers, and other data scientists, to define problem statements, design experiments, and develop data-driven solutions. Analyze large and complex datasets to identify patterns, trends, and opportunities for improvement in user engagement, content selection, and recommendation algorithms. Develop and implement machine learning models and algorithms to improve the performance of our recommendation systems, content ranking, and user experience.",
-        "educationalRequirements" : "Master's or Ph.D. degree in Computer Science, Statistics, Applied Mathematics, or a related field.",
-        "experience" : "1-2 Years in this field.",
-        "contactInformation" : {
-            "phone" : "96784-99 33 77",
-            "email" : "hr@netflix.com"
-        }
-    },
-    {
-        "id": "3",
-        "companyLogo": "https://i.ibb.co/k1TZKH9/tesla-9-1.png",
-        "jobTitle": "Auto Technician",
-        "companyName" : "Tesla",
-        "jobStatus" : "Onsite",
-        "location" : "Texas, USA",
-        "jobType" : "Full Time",
-        "salary" : "110K - 160K",
-        "jobDescription" : "As an Automotive Technician at Tesla Inc., you will be part of a highly skilled team of technicians working on cutting-edge electric vehicles (EVs) and energy products. You will play a critical role in maintaining and repairing Tesla's advanced technology vehicles, ensuring their performance, reliability, and safety. Tesla is a fast-growing and innovative company, and we are looking for skilled and dedicated technicians who are passionate about electric vehicles and sustainable energy.",
-        "jobResponsibility" : "Perform diagnosis, maintenance, and repair of Tesla vehicles, including electric powertrains, charging systems, and onboard computer systems. Use diagnostic tools, equipment, and software to identify and troubleshoot issues with Tesla vehicles, and perform necessary repairs or replacements. Follow standard operating procedures (SOPs) and repair manuals to perform repairs and ensure compliance with Tesla's quality and safety standards.",
-        "educationalRequirements" : "High school diploma or equivalent. Formal technical training from an accredited automotive school is preferred.",
-        "experience" : "3-4 Years in this field.",
-        "contactInformation" : {
-            "phone" : "16458-33 22 44",
-            "email" : "hr@tesla.com"
-        }
-    },
-    {
-        "id": "4",
-        "companyLogo": "https://i.ibb.co/rGWnrH4/amazon-prime.png",
-        "jobTitle": "Operations Specialist",
-        "companyName" : "Amazon Prime",
-        "jobStatus" : "Remote",
-        "location" : "Chittagong, Bangladesh",
-        "jobType" : "Full Time",
-        "salary" : "100K - 150K",
-        "jobDescription" : "As an Amazon Prime Operations Specialist, you will be responsible for managing and optimizing operations related to Amazon Prime, a membership program that offers fast, free shipping, exclusive deals, and access to Amazon's digital content. You will play a critical role in ensuring the smooth execution of Prime operations, including order fulfillment, delivery, customer service, and program expansion. Amazon is a fast-paced and customer-centric company, and we are looking for individuals who are detail-oriented, analytical, and customer-focused to join our Prime operations team.",
-        "jobResponsibility" : "Manage day-to-day operations related to Amazon Prime, including order fulfillment, delivery, customer service, and program expansion. Monitor Prime operational metrics and performance indicators, analyze data, and identify opportunities for process improvement and efficiency. Collaborate with cross-functional teams, including Fulfillment Centers, Transportation, Customer Service, and Marketing, to ensure seamless Prime operations.",
-        "educationalRequirements" : "Bachelor's degree in Business, Operations, Supply Chain, or a related field. Relevant work experience may be considered in lieu of a degree.",
-        "experience" : "2-3 Years in this field.",
-        "contactInformation" : {
-            "phone" : "01950-77 88 99",
-            "email" : "hr@amazonprime.com"
-        }
-    },
-    {
-        "id": "5",
-        "companyLogo": "https://i.ibb.co/xfN7SbR/airbnb-logo.jpg",
-        "jobTitle": "Guest Experience Specialist",
-        "companyName" : "Airbnb",
-        "jobStatus" : "Remote",
-        "location" : "Rajshahi, Bangladesh",
-        "jobType" : "Part Time",
-        "salary" : "70K - 105K",
-        "jobDescription" : "As an Airbnb Guest Experience Specialist, you will be responsible for providing exceptional customer service to guests who book accommodations through the Airbnb platform. You will play a crucial role in ensuring that guests have a seamless and enjoyable experience from booking to check-out. You will handle guest inquiries, resolve issues, and provide support to hosts, all while delivering a high level of service and professionalism. Airbnb is a global hospitality company, and we are looking for individuals who are customer-focused, detail-oriented, and skilled in communication to join our Guest Experience team.",
-        "jobResponsibility" : "Respond to guest inquiries and provide support via phone, email, chat, or other communication channels in a prompt and courteous manner. Resolve guest issues and complaints, including booking modifications, cancellations, refunds, and disputes, with a focus on finding mutually beneficial solutions. Provide guidance and support to hosts on how to use the Airbnb platform, including listing management, pricing, reservations, and guest communication.",
-        "educationalRequirements" : "Bachelor's degree in Hospitality, Business, Communications, or a related field. Relevant work experience may be considered in lieu of a degree.",
-        "experience" : "2-3 Years in this field.",
-        "contactInformation" : {
-            "phone" : "01850-12 34 56",
-            "email" : "hr@airbnb.com"
-        }
-    },
-    {
-        "id": "6",
-        "companyLogo": "https://i.ibb.co/LvvHf24/1200px-Hoichoi-Logos-3.png",
-        "jobTitle": "Acquisition Manager",
-        "companyName" : "Hoichoi",
-        "jobStatus" : "Onsite",
-        "location" : "Kolkata, India",
-        "jobType" : "Part Time",
-        "salary" : "56K - 90K",
-        "jobDescription" : "As a Content Acquisition Manager at Hoichoi, you will be responsible for identifying, acquiring, and managing content partnerships with various content providers to enhance our digital streaming platform's content library. You will work closely with the Content team to curate and license content that aligns with Hoichoi's content strategy and audience preferences. Hoichoi is a leading Bengali digital entertainment platform, and we are looking for a creative, data-driven, and result-oriented individual to drive content acquisition efforts and contribute to our growth.",
-        "jobResponsibility" : "Identify and evaluate potential content partners, including production houses, studios, and individual content creators, to acquire high-quality Bengali language content for Hoichoi's platform. Negotiate content licensing agreements, including rights, terms, and pricing, while ensuring alignment with Hoichoi's content strategy and financial goals. Collaborate with cross-functional teams, including Content, Legal, Finance, and Operations, to streamline content acquisition workflows and ensure compliance with licensing agreements.",
-        "educationalRequirements" : "Bachelor's degree in Business, Media, Communications, or a related field. Relevant work experience may be considered in lieu of a degree.",
-        "experience" : "1-2 Years in this field.",
-        "contactInformation" : {
-            "phone" : "96122-00 55 112",
-            "email" : "hr@hoichoi.com"
-        }
+  {
+    "id": "1",
+    "companyName": "Google LLC",
+    "companyAccent": "#4285F4",
+    "companyInitials": "G",
+    "jobTitle": "Senior Software Engineer",
+    "category": "Engineering",
+    "jobStatus": "Remote",
+    "location": "Dhaka, Bangladesh",
+    "jobType": "Full Time",
+    "salaryMin": 115,
+    "salaryMax": 165,
+    "salary": "$115K - $165K",
+    "experienceLevel": "Senior",
+    "skills": ["TypeScript", "React", "Go", "Distributed Systems"],
+    "postedAt": "2026-12-26",
+    "companySize": "10,000+ employees",
+    "jobDescription": "Join Google's developer experience team building fast, reliable web infrastructure and cloud tooling used by millions of engineers worldwide. You will architect end-to-end features, raise quality standards through code reviews, and mentor junior teammates across distributed time zones.",
+    "jobResponsibility": "Design scalable frontend and API architectures, optimize Core Web Vitals for high-traffic products, collaborate closely with product managers and UX designers, write automated tests, and lead technical RFCs for upcoming platform milestones.",
+    "educationalRequirements": "Bachelor's or Master's degree in Computer Science, Software Engineering, or equivalent practical experience.",
+    "experience": "4+ years building production web applications.",
+    "benefits": [
+      "Annual equity refresh and performance bonus",
+      "Remote workspace and home-office stipend",
+      "Comprehensive global health insurance",
+      "Dedicated learning budget and conference leave"
+    ],
+    "contactInformation": {
+      "phone": "+880 1750-001122",
+      "email": "careers@google-demo.example"
     }
-    
-    
+  },
+  {
+    "id": "2",
+    "companyName": "Stripe",
+    "companyAccent": "#635BFF",
+    "companyInitials": "ST",
+    "jobTitle": "Staff Frontend Engineer",
+    "category": "Engineering",
+    "jobStatus": "Hybrid",
+    "location": "Singapore",
+    "jobType": "Full Time",
+    "salaryMin": 135,
+    "salaryMax": 190,
+    "salary": "$135K - $190K",
+    "experienceLevel": "Lead",
+    "skills": ["React", "TypeScript", "Design Systems", "Accessibility"],
+    "postedAt": "2026-12-24",
+    "companySize": "5,000+ employees",
+    "jobDescription": "Help shape Stripe's merchant dashboard and reusable component architecture serving millions of online businesses. You will partner with design systems engineers to deliver crisp, accessible financial interfaces with zero tolerance for latency or visual regressions.",
+    "jobResponsibility": "Own frontend architecture across checkout and billing dashboards, drive WCAG 2.2 accessibility compliance, mentor senior engineers, establish observability and error-budget dashboards, and reduce bundle size across micro-frontends.",
+    "educationalRequirements": "Bachelor's degree in Computer Science or equivalent industry track record.",
+    "experience": "6+ years in modern frontend engineering.",
+    "benefits": [
+      "Competitive base salary plus RSU grants",
+      "Flexible hybrid schedule with commuter support",
+      "Full family medical and dental coverage",
+      "Quarterly wellness and recharge days"
+    ],
+    "contactInformation": {
+      "phone": "+65 6812-3400",
+      "email": "frontend@stripe-demo.example"
+    }
+  },
+  {
+    "id": "3",
+    "companyName": "Vercel",
+    "companyAccent": "#111827",
+    "companyInitials": "VC",
+    "jobTitle": "Cloud Platform Engineer",
+    "category": "Engineering",
+    "jobStatus": "Remote",
+    "location": "Berlin, Germany",
+    "jobType": "Full Time",
+    "salaryMin": 120,
+    "salaryMax": 170,
+    "salary": "$120K - $170K",
+    "experienceLevel": "Senior",
+    "skills": ["Node.js", "Rust", "Edge Runtime", "Kubernetes"],
+    "postedAt": "2026-12-22",
+    "companySize": "500+ employees",
+    "jobDescription": "Build next-generation build pipelines, global edge routing, and observability tooling powering modern frontend frameworks. Our team values high autonomy, written clarity, and rapid iteration backed by real telemetry.",
+    "jobResponsibility": "Improve serverless cold-start latency, develop edge caching strategies, maintain multi-region failover automation, partner with open-source framework maintainers, and participate in on-call reliability reviews.",
+    "educationalRequirements": "Degree in Computer Engineering or proven open-source/systems experience.",
+    "experience": "3-5 years with cloud infrastructure and distributed backends.",
+    "benefits": [
+      "Remote-first culture across EMEA and APAC",
+      "Latest MacBook Pro and studio monitor allowance",
+      "Generous paid time off and sabbatical program",
+      "Stock options with transparent valuation updates"
+    ],
+    "contactInformation": {
+      "phone": "+49 30 5550-2219",
+      "email": "infra@vercel-demo.example"
+    }
+  },
+  {
+    "id": "4",
+    "companyName": "Netflix",
+    "companyAccent": "#E50914",
+    "companyInitials": "N",
+    "jobTitle": "Data Scientist",
+    "category": "Engineering",
+    "jobStatus": "Onsite",
+    "location": "Mumbai, India",
+    "jobType": "Full Time",
+    "salaryMin": 95,
+    "salaryMax": 140,
+    "salary": "$95K - $140K",
+    "experienceLevel": "Mid-Level",
+    "skills": ["Python", "SQL", "A/B Testing", "Machine Learning"],
+    "postedAt": "2026-12-19",
+    "companySize": "10,000+ employees",
+    "jobDescription": "Drive personalization, content discovery, and subscriber retention strategies for regional audiences. You will work side-by-side with product leaders and streaming engineers to translate complex behavioral signals into high-impact experiments.",
+    "jobResponsibility": "Design rigorous online experiments, build predictive churn and engagement models, craft executive-ready analytics narratives, and maintain reproducible SQL/Python pipelines for recommendation systems.",
+    "educationalRequirements": "Master's or Ph.D. in Statistics, Computer Science, Mathematics, or related quantitative field.",
+    "experience": "2-4 years in applied data science or experimentation.",
+    "benefits": [
+      "Top-of-market all-cash compensation option",
+      "Unlimited responsible vacation policy",
+      "Relocation assistance for onsite candidates",
+      "Comprehensive mental health and wellness support"
+    ],
+    "contactInformation": {
+      "phone": "+91 22 6640-7800",
+      "email": "data@netflix-demo.example"
+    }
+  },
+  {
+    "id": "5",
+    "companyName": "Shopify",
+    "companyAccent": "#008060",
+    "companyInitials": "SH",
+    "jobTitle": "Full-Stack Developer",
+    "category": "Engineering",
+    "jobStatus": "Remote",
+    "location": "Toronto, Canada",
+    "jobType": "Contract",
+    "salaryMin": 85,
+    "salaryMax": 120,
+    "salary": "$85K - $120K",
+    "experienceLevel": "Mid-Level",
+    "skills": ["React", "GraphQL", "PostgreSQL", "Docker"],
+    "postedAt": "2026-12-15",
+    "companySize": "8,000+ employees",
+    "jobDescription": "Accelerate merchant storefront tools during our seasonal expansion cycle. You will ship resilient GraphQL endpoints, interactive analytics widgets, and checkout optimizations inside a fast-moving remote squad.",
+    "jobResponsibility": "Implement end-to-end merchant features using React and GraphQL, write thorough unit and integration tests, review pull requests, diagnose slow SQL queries, and document API contracts cleanly.",
+    "educationalRequirements": "Bachelor's degree in Computer Science or equivalent bootcamp/portfolio experience.",
+    "experience": "2-3 years shipping full-stack SaaS products.",
+    "benefits": [
+      "Flexible contract hours with async-first workflows",
+      "Option to convert to full-time after 6 months",
+      "Stipend for home office accessories",
+      "Direct mentorship from principal engineers"
+    ],
+    "contactInformation": {
+      "phone": "+1 416-555-0194",
+      "email": "talent@shopify-demo.example"
+    }
+  },
+  {
+    "id": "6",
+    "companyName": "Figma",
+    "companyAccent": "#A259FF",
+    "companyInitials": "F",
+    "jobTitle": "Senior Product Designer",
+    "category": "Creative Design",
+    "jobStatus": "Hybrid",
+    "location": "San Francisco, USA",
+    "jobType": "Full Time",
+    "salaryMin": 125,
+    "salaryMax": 175,
+    "salary": "$125K - $175K",
+    "experienceLevel": "Senior",
+    "skills": ["Figma", "Design Systems", "Prototyping", "UX Research"],
+    "postedAt": "2026-12-27",
+    "companySize": "1,200+ employees",
+    "jobDescription": "Design collaborative workflows that empower product teams from first sketch to production handoff. You will balance deep craft, systems thinking, and iterative user testing across desktop and browser canvases.",
+    "jobResponsibility": "Own end-to-end flows from early wireframes to crisp interactive prototypes, partner closely with engineers during polish sprints, evolve our core component library, and synthesize feedback from weekly customer interviews.",
+    "educationalRequirements": "Degree in Human-Computer Interaction, Interaction Design, or strong shipped product portfolio.",
+    "experience": "4+ years designing complex SaaS or creative tools.",
+    "benefits": [
+      "Equity package with annual refresh",
+      "Health, dental, and vision covered at 100%",
+      "Annual $2,000 craft & design education stipend",
+      "Catered meals on hybrid studio days"
+    ],
+    "contactInformation": {
+      "phone": "+1 415-555-0148",
+      "email": "design@figma-demo.example"
+    }
+  },
+  {
+    "id": "7",
+    "companyName": "Canva",
+    "companyAccent": "#00C4CC",
+    "companyInitials": "CV",
+    "jobTitle": "Brand & Motion Designer",
+    "category": "Creative Design",
+    "jobStatus": "Remote",
+    "location": "Sydney, Australia",
+    "jobType": "Full Time",
+    "salaryMin": 80,
+    "salaryMax": 115,
+    "salary": "$80K - $115K",
+    "experienceLevel": "Mid-Level",
+    "skills": ["Motion Design", "After Effects", "Illustration", "Figma"],
+    "postedAt": "2026-12-20",
+    "companySize": "4,000+ employees",
+    "jobDescription": "Bring Canva's global campaigns and in-product celebrations to life with expressive typography, crisp micro-interactions, and scalable brand templates used by millions of creators every day.",
+    "jobResponsibility": "Produce launch motion reels, craft reusable Lottie micro-animations for web and mobile teams, refine brand illustration guidelines, and collaborate with copywriters on storytelling campaigns.",
+    "educationalRequirements": "Diploma or Bachelor's degree in Visual Communication, Graphic Design, or equivalent reel.",
+    "experience": "2-4 years in brand identity or digital motion design.",
+    "benefits": [
+      "Annual Vibe & Thrive wellness allowance",
+      "Remote flexibility with regional co-working hubs",
+      "Equity ownership program for every employee",
+      "Paid volunteer leave each year"
+    ],
+    "contactInformation": {
+      "phone": "+61 2 8000-4410",
+      "email": "creative@canva-demo.example"
+    }
+  },
+  {
+    "id": "8",
+    "companyName": "Airbnb",
+    "companyAccent": "#FF5A5F",
+    "companyInitials": "AB",
+    "jobTitle": "UX Content Designer",
+    "category": "Creative Design",
+    "jobStatus": "Remote",
+    "location": "Rajshahi, Bangladesh",
+    "jobType": "Part Time",
+    "salaryMin": 55,
+    "salaryMax": 82,
+    "salary": "$55K - $82K",
+    "experienceLevel": "Entry",
+    "skills": ["UX Writing", "Content Strategy", "Accessibility", "Figma"],
+    "postedAt": "2026-12-11",
+    "companySize": "6,500+ employees",
+    "jobDescription": "Craft clear, empathetic microcopy and onboarding journeys that help guests and hosts feel confident at every booking milestone. You will work directly with designers, researchers, and localization teams.",
+    "jobResponsibility": "Audit existing interface copy, write concise empty states and error recovery messages, collaborate on voice-and-tone style guides, and validate terminology clarity through usability testing.",
+    "educationalRequirements": "Bachelor's degree in Communications, English, Design, or related field.",
+    "experience": "1-2 years in UX writing, editing, or digital product content.",
+    "benefits": [
+      "Annual travel credit to experience stays worldwide",
+      "Flexible part-time schedule (24 hrs/week)",
+      "Learning & writing workshop reimbursements",
+      "Supportive remote design critique culture"
+    ],
+    "contactInformation": {
+      "phone": "+880 1850-123456",
+      "email": "content@airbnb-demo.example"
+    }
+  },
+  {
+    "id": "9",
+    "companyName": "HubSpot",
+    "companyAccent": "#FF7A59",
+    "companyInitials": "HS",
+    "jobTitle": "Growth Marketing Lead",
+    "category": "Marketing & Sales",
+    "jobStatus": "Hybrid",
+    "location": "London, UK",
+    "jobType": "Full Time",
+    "salaryMin": 95,
+    "salaryMax": 135,
+    "salary": "$95K - $135K",
+    "experienceLevel": "Lead",
+    "skills": ["SEO", "Lifecycle Marketing", "GA4", "CRO"],
+    "postedAt": "2026-12-25",
+    "companySize": "7,500+ employees",
+    "jobDescription": "Lead acquisition and activation experiments across EMEA for HubSpot's startup tier. You will combine sharp creative instincts with disciplined cohort analysis to accelerate qualified pipeline growth.",
+    "jobResponsibility": "Own quarterly funnel OKRs, coordinate multi-channel launch campaigns, optimize landing page conversion rates, manage a team of three marketers, and report weekly attribution insights to leadership.",
+    "educationalRequirements": "Bachelor's degree in Marketing, Economics, Business, or proven growth track record.",
+    "experience": "5+ years in B2B SaaS growth or demand generation.",
+    "benefits": [
+      "Hybrid London office with flexible remote days",
+      "Annual $5,000 tuition reimbursement",
+      "4-week paid sabbatical after 5 years",
+      "Performance bonus tied to team OKRs"
+    ],
+    "contactInformation": {
+      "phone": "+44 20 7946-0821",
+      "email": "growth@hubspot-demo.example"
+    }
+  },
+  {
+    "id": "10",
+    "companyName": "Hoichoi",
+    "companyAccent": "#D9232D",
+    "companyInitials": "HC",
+    "jobTitle": "Content Acquisition Manager",
+    "category": "Marketing & Sales",
+    "jobStatus": "Onsite",
+    "location": "Kolkata, India",
+    "jobType": "Part Time",
+    "salaryMin": 50,
+    "salaryMax": 78,
+    "salary": "$50K - $78K",
+    "experienceLevel": "Mid-Level",
+    "skills": ["Partnerships", "Licensing", "Negotiation", "Media Strategy"],
+    "postedAt": "2026-12-17",
+    "companySize": "350+ employees",
+    "jobDescription": "Identify, negotiate, and launch original Bengali digital entertainment partnerships across studios and independent filmmakers. You will align licensing investments directly with subscriber growth trends.",
+    "jobResponsibility": "Evaluate pitch decks and market performance data, negotiate distribution rights and revenue-share agreements, coordinate launch windows with marketing, and maintain strong creator relationships.",
+    "educationalRequirements": "Bachelor's degree in Media, Communications, Business, or related discipline.",
+    "experience": "2-3 years in digital media partnerships or licensing.",
+    "benefits": [
+      "Direct access to regional film festivals and premieres",
+      "Performance-linked acquisition incentives",
+      "Health insurance and commuter allowance",
+      "Collaborative creative studio environment"
+    ],
+    "contactInformation": {
+      "phone": "+91 33 4000-5512",
+      "email": "partners@hoichoi-demo.example"
+    }
+  },
+  {
+    "id": "11",
+    "companyName": "Notion",
+    "companyAccent": "#1F2937",
+    "companyInitials": "NT",
+    "jobTitle": "Enterprise Account Executive",
+    "category": "Marketing & Sales",
+    "jobStatus": "Remote",
+    "location": "New York, USA",
+    "jobType": "Full Time",
+    "salaryMin": 110,
+    "salaryMax": 160,
+    "salary": "$110K - $160K",
+    "experienceLevel": "Senior",
+    "skills": ["B2B Sales", "SaaS", "Pipeline Management", "Storytelling"],
+    "postedAt": "2026-12-23",
+    "companySize": "800+ employees",
+    "jobDescription": "Help enterprise organizations unify docs, wikis, and projects inside Notion. You will lead consultative discovery cycles, partner with solutions architects, and close strategic multi-year expansions.",
+    "jobResponsibility": "Manage full-cycle enterprise deals, forecast pipeline accurately in CRM, run executive product workshops, coordinate security and procurement reviews, and nurture long-term champion relationships.",
+    "educationalRequirements": "Bachelor's degree or equivalent enterprise SaaS closing experience.",
+    "experience": "4+ years exceeding quota in SaaS account management.",
+    "benefits": [
+      "Uncapped commission accelerators",
+      "Monthly meal and workspace stipend",
+      "Comprehensive US/global benefits plan",
+      "Annual company offsite retreat"
+    ],
+    "contactInformation": {
+      "phone": "+1 212-555-0167",
+      "email": "sales@notion-demo.example"
+    }
+  },
+  {
+    "id": "12",
+    "companyName": "Amazon Prime",
+    "companyAccent": "#00A8E1",
+    "companyInitials": "AP",
+    "jobTitle": "Financial Operations Analyst",
+    "category": "Account & Finance",
+    "jobStatus": "Remote",
+    "location": "Chittagong, Bangladesh",
+    "jobType": "Full Time",
+    "salaryMin": 72,
+    "salaryMax": 108,
+    "salary": "$72K - $108K",
+    "experienceLevel": "Mid-Level",
+    "skills": ["Excel", "SQL", "FP&A", "Forecasting"],
+    "postedAt": "2026-12-21",
+    "companySize": "10,000+ employees",
+    "jobDescription": "Partner with regional fulfillment and membership leads to track unit economics, forecast quarterly budgets, and pinpoint operational cost savings across Prime delivery networks.",
+    "jobResponsibility": "Build automated weekly KPI scorecards, investigate variance drivers across logistics budgets, prepare executive QBR decks, and partner with data engineers to improve financial reporting pipelines.",
+    "educationalRequirements": "Bachelor's degree in Finance, Accounting, Economics, or Supply Chain.",
+    "experience": "2-3 years in FP&A, operations finance, or business analytics.",
+    "benefits": [
+      "Annual restricted stock units and bonus",
+      "Full remote setup reimbursement",
+      "Health coverage for employee and dependents",
+      "Structured career mobility across business units"
+    ],
+    "contactInformation": {
+      "phone": "+880 1950-778899",
+      "email": "finance@amazon-demo.example"
+    }
+  },
+  {
+    "id": "13",
+    "companyName": "Wise",
+    "companyAccent": "#163300",
+    "companyInitials": "W",
+    "jobTitle": "Senior Accounting Manager",
+    "category": "Account & Finance",
+    "jobStatus": "Hybrid",
+    "location": "Dublin, Ireland",
+    "jobType": "Full Time",
+    "salaryMin": 98,
+    "salaryMax": 138,
+    "salary": "$98K - $138K",
+    "experienceLevel": "Senior",
+    "skills": ["IFRS", "Auditing", "Reconciliation", "ERP Systems"],
+    "postedAt": "2026-12-18",
+    "companySize": "5,500+ employees",
+    "jobDescription": "Lead monthly close accuracy, multi-currency reconciliation controls, and regulatory audit readiness for our fast-growing European treasury entities.",
+    "jobResponsibility": "Supervise month-end close checklists, partner with external auditors on IFRS filings, automate reconciliation workflows with engineering, and coach a team of four financial accountants.",
+    "educationalRequirements": "CPA, ACCA, or ACA qualification with Bachelor's degree in Accounting.",
+    "experience": "5+ years in fintech or international corporate accounting.",
+    "benefits": [
+      "6-week paid sabbatical every 4 years",
+      "Flexible hybrid working from Dublin hub",
+      "Generous pension matching contributions",
+      "Equity options vesting from year one"
+    ],
+    "contactInformation": {
+      "phone": "+353 1 555-0192",
+      "email": "accounting@wise-demo.example"
+    }
+  },
+  {
+    "id": "14",
+    "companyName": "PayPal",
+    "companyAccent": "#003087",
+    "companyInitials": "PP",
+    "jobTitle": "Risk & Treasury Associate",
+    "category": "Account & Finance",
+    "jobStatus": "Onsite",
+    "location": "Austin, USA",
+    "jobType": "Contract",
+    "salaryMin": 68,
+    "salaryMax": 96,
+    "salary": "$68K - $96K",
+    "experienceLevel": "Entry",
+    "skills": ["Risk Modeling", "Financial Analysis", "Python", "Compliance"],
+    "postedAt": "2026-12-14",
+    "companySize": "10,000+ employees",
+    "jobDescription": "Support global liquidity monitoring, merchant reserve assessments, and payment compliance reviews inside PayPal's treasury risk group.",
+    "jobResponsibility": "Monitor daily settlement exposures, compile regulatory compliance packets, assist senior analysts with stress-test models, and flag anomalous transaction volume patterns promptly.",
+    "educationalRequirements": "Bachelor's degree in Finance, Quantitative Economics, or Accounting.",
+    "experience": "1-2 years in banking, treasury, or financial risk.",
+    "benefits": [
+      "Structured mentoring from senior treasury directors",
+      "Onsite fitness and wellness facilities",
+      "Paid holidays and flexible Friday afternoons",
+      "Strong pathway to full-time analyst roles"
+    ],
+    "contactInformation": {
+      "phone": "+1 512-555-0133",
+      "email": "treasury@paypal-demo.example"
+    }
+  }
 ]

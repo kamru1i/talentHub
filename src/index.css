@@ -1,6 +1,9 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 @plugin "daisyui" {
-  themes: light --default;
+  themes:
+    light --default,
+    dark --prefersdark;
 }
 
 @layer base {
@@ -9,7 +12,12 @@
   }
 
   body {
-    font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-family:
+      "Manrope",
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      sans-serif;
   }
 
   button:not(:disabled),
