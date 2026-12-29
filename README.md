@@ -2,157 +2,227 @@
 
 # TalentHub
 
-**A modern career portal & application-tracking workspace built with React 19, TypeScript, Tailwind CSS 4, and Recharts 3.**
+**A modern career portal and application-tracking workspace built with React 19, TypeScript 6, Tailwind CSS 4, and Recharts 3.**
 
-Discover curated roles with transparent salary ranges, inspect live job-market analytics, publish new listings, and manage every application from bookmark to offer — all backed by automated tests and CI/CD.
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-talenthub--careers.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white)](https://talenthub-careers.netlify.app/)
-[![CI Status](https://img.shields.io/github/actions/workflow/status/kamru1i/talentHub/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/kamru1i/talentHub/actions/workflows/ci.yml)
-![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827)
-![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Tests-31%20Passing-10B981?style=for-the-badge&logo=vitest&logoColor=white)
-![Security](https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-059669?style=for-the-badge)
+Search curated roles with transparent salary ranges, inspect real-time market analytics, publish new listings, and track every application from bookmark to offer — backed by automated tests and CI/CD.
 
 <br />
 
-<img src="./public/og-image.png" alt="TalentHub — Modern Career Portal" width="100%" />
+[![CI](https://github.com/kamru1i/talentHub/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/kamru1i/talentHub/actions/workflows/ci.yml)
+![React 19.3.1](https://img.shields.io/badge/React-19.3.1-61DAFB?style=flat-square&logo=react&logoColor=111827)
+![TypeScript 6.0.3](https://img.shields.io/badge/TypeScript-6.0.3-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React Router 7.18.8](https://img.shields.io/badge/React_Router-7.18.8-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS 4.3.5](https://img.shields.io/badge/Tailwind_CSS-4.3.5-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![DaisyUI 5.8.3](https://img.shields.io/badge/DaisyUI-5.8.3-5A0EF8?style=flat-square&logo=daisyui&logoColor=white)
+![Recharts 3.11.3](https://img.shields.io/badge/Recharts-3.11.3-8B5CF6?style=flat-square)
+![Vitest 5.1.2](https://img.shields.io/badge/Vitest_5.1.2-31_passing-10B981?style=flat-square&logo=vitest&logoColor=white)
+![Netlify](https://img.shields.io/badge/Hosted_on-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=111827)
+![npm audit](https://img.shields.io/badge/npm_audit-0_vulnerabilities-059669?style=flat-square)
+
+<br />
+
+**[Live App](https://talenthub-careers.netlify.app/)** · **[Market Analytics](https://talenthub-careers.netlify.app/analytics)** · **[CI Workflow](https://github.com/kamru1i/talentHub/actions/workflows/ci.yml)**
 
 </div>
 
+<br />
+
+![TalentHub Desktop Preview](./docs/preview.png)
+
+> **30-Second Quick Tour** — No account or signup required (everything runs cleanly in your browser workspace):
+>
+> 1. On [**Home**](https://talenthub-careers.netlify.app/), click any **Browse by Category** card to filter roles live.
+> 2. Type a skill (e.g., `TypeScript`, `Figma`, `SQL`), combine **Work Mode** chips (`Remote`, `Hybrid`, `Onsite`), **Job Type**, and **Sort: Salary High to Low**.
+> 3. Open [**Job Details**](https://talenthub-careers.netlify.app/viewDetails/1), click **Apply Now**, fill the validated modal, and submit (portfolio URL, resume metadata, and cover note are optional).
+> 4. Visit [**Applied Jobs**](https://talenthub-careers.netlify.app/appliedJobs) to update hiring stages (`Applied` → `Interviewing` → `Offer` / `Rejected`), check the **Saved** tab, or click **Export JSON / Import JSON**.
+> 5. Click **Post a Job** in the header to publish a custom role and see it appear immediately across search, details, and [**Analytics**](https://talenthub-careers.netlify.app/analytics).
+> 6. Toggle **Light / Dark Mode** in the top bar — theme preference persists without a flash of incorrect colors.
+
 ---
 
-## What Is TalentHub?
+## Table of Contents
 
-**TalentHub** is a production-styled, single-page **career discovery portal and application tracking system (ATS-lite)** designed to showcase full-lifecycle frontend engineering — from responsive UI craft and interactive data visualization to strict type safety, client-side persistence, automated testing, and continuous deployment.
-
-Whether you are a **client** evaluating UI/UX polish or a **hiring team** reviewing code quality, every workflow works out of the box with zero backend setup required.
+- [Project Overview & System Architecture](#project-overview--system-architecture)
+- [Key Features](#key-features)
+- [Application Routes](#application-routes)
+- [Performance & Security Highlights](#performance--security-highlights)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Local Development Setup](#local-development-setup)
+- [CI/CD & Deployment](#cicd--deployment)
+- [Author](#author)
 
 ---
 
-## Live Demo & 60-Second Reviewer Walkthrough
+## Project Overview & System Architecture
 
-| Route                                                                                     | Purpose                                                                                          |
-| :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------- |
-| [**Home (`/`)**](https://talenthub-careers.netlify.app/)                                  | Hero overview with live metrics, interactive category cards, search, filtering, and sorting      |
-| [**Analytics (`/analytics`)**](https://talenthub-careers.netlify.app/analytics)           | Real-time salary benchmarks, work-mode share, supply-vs-application radar, and pipeline progress |
-| [**Applied & Saved (`/appliedJobs`)**](https://talenthub-careers.netlify.app/appliedJobs) | Application pipeline tracker, hiring-stage updates, saved bookmarks, and JSON backup/restore     |
-| [**Job Details (`/viewDetails/1`)**](https://talenthub-careers.netlify.app/viewDetails/1) | Full role breakdown, required skills, benefits, contact card, and validated Apply modal          |
-| [**Engineering Q&A (`/blog`)**](https://talenthub-careers.netlify.app/blog)               | Accessible accordion covering React architecture, hooks, performance, and portfolio readiness    |
+**TalentHub** is a standalone single-page career discovery and application-tracking application (`ATS-lite`). It demonstrates end-to-end modern frontend engineering: strict TypeScript domain modeling, accessible interactive UI flows, isolated client-side persistence with schema validation and legacy migration, pure testable filtering/analytics logic, route-level code splitting, automated unit and integration testing, and continuous deployment.
 
-> **Compatibility:** Legacy `/statistics` links automatically redirect to `/analytics`.
+```mermaid
+flowchart LR
+  Seed["public/jobData.json\n(14 curated roles)"] --> Loader["React Router 7 Loaders\n(fetchJson + HTTP guard)"]
+  Storage["Browser localStorage\n(src/services/storage.ts)"] --> JobsCtx["JobsContext\n(useJobs hook)"]
+  Theme["OS / localStorage\n(Theme Preference)"] --> ThemeCtx["ThemeContext\n(useTheme hook)"]
 
-**Try these flows in under a minute:**
+  Loader --> Views["Route Views\n(Home, ViewDetails, AppliedJobs, Blog)"]
+  JobsCtx --> Views
+  ThemeCtx --> Views
 
-1. Click any **Browse by Category** card (`Engineering`, `Creative Design`, `Marketing & Sales`, `Account & Finance`) to filter roles live.
-2. Search by skill (e.g., `TypeScript`, `Figma`, `SQL`), combine **Work Mode** chips (`Remote`, `Hybrid`, `Onsite`), **Job Type**, and **Sort: Salary High to Low**.
-3. Open a role and click **Apply Now** — submit your details (including optional portfolio URL, resume metadata, and cover note).
-4. Visit **Applied Jobs** to advance the hiring stage (`Applied` → `Interviewing` → `Offer` / `Rejected`), switch to the **Saved** tab, or **Export / Import JSON**.
-5. Click **Post a Job** in the header to publish a new listing and see it immediately appear in search, detail views, and `/analytics` charts.
-6. Toggle **Light / Dark Mode** in the header — themes respect OS preference and persist without a flash of incorrect colors.
+  Loader --> Engine["Pure Domain Engine\n(src/services/jobsFilter.ts)"]
+  JobsCtx --> Engine
+  Engine --> Views
+  Engine --> Analytics["AnalyticsDashboard\n(Lazy Recharts 3 Chunk)"]
+
+  Repo["GitHub (main)"] --> CI["GitHub Actions CI\n(typecheck, lint, format, test, build)"]
+  Repo --> Netlify["Netlify Production CD\n(netlify.toml + SPA redirects)"]
+```
+
+- **Note on Backend / Data Layer:** TalentHub intentionally ships as a zero-setup client SPA backed by `public/jobData.json` and safe `localStorage` persistence (`src/services/storage.ts`), with JSON export/import backups. Because all storage access is isolated behind a single service module, replacing it with a REST/GraphQL backend and auth provider requires minimal UI refactoring.
 
 ---
 
 ## Key Features
 
-### For Job Seekers & Candidates
-
-- **Curated 14-Role Dataset with Official SVG Logos:** Realistic listings across 4 categories with inline, theme-aware vector brand marks for Google, Stripe, Vercel, Netflix, Shopify, Figma, Canva, Airbnb, HubSpot, Hoichoi, Notion, Amazon Prime, Wise, and PayPal (zero external image requests).
-- **Multi-Faceted Search & Sorting:** Live matching across job title, company, location, category, and skill tags, combined with work-mode chips, job-type filters, and salary/date sorting.
-- **Rich Job Detail Pages:** Full description, key responsibilities, skill chips, educational & experience requirements, benefits checklist, team size, posted date, contact info, and graceful **Job Not Found** handling.
-- **Validated Application Modal:** Client-side validation for required fields, email format, optional portfolio/LinkedIn URL, resume file metadata preview, and cover note.
-- **Application Pipeline & Bookmarks:** Update hiring stages inline, filter applications by stage or work mode, bookmark/unsave roles across pages, withdraw applications, and see a live badge count in the header.
-- **Portable Workspace Backups:** One-click **Export JSON / Import JSON** for `applications`, `savedJobIds`, and `customJobs`, plus automatic migration from legacy `applied-job` `localStorage` entries.
-
-### For Employers & Recruiters
-
-- **Post a New Role (`PostJobModal`):** Validated publishing modal supporting title, company, category, work mode, job type, location, min/max salary range (`$K`), experience level, comma-separated skills, description, and contact email.
-- **Instant Live Integration:** Custom posted jobs merge seamlessly with seed roles across search, details, bookmarks, applications, and market analytics — with monogram fallback badges for arbitrary company names and one-click deletion.
-
-### Career & Job Market Analytics (`/analytics`)
-
-- **4 Real-Time KPI Cards:** Total open roles, average salary range (`$K` USD), Remote/Hybrid share (`%`), and personal pipeline summary (`Applied / Saved`).
-- **Interactive Recharts 3 Visualizations:**
-  - **Average Salary Range by Category** (`BarChart` comparing average min vs. max compensation)
-  - **Work Mode Distribution** (donut `PieChart` across Remote, Hybrid, and Onsite)
-  - **Market Supply vs. Your Applications** (`RadarChart` mapping open roles against submitted applications)
-  - **Application Pipeline Stages** (live progress bars across `Applied`, `Interviewing`, `Offer`, and `Rejected`)
-
-### UX, Performance & Accessibility
-
-- **Flash-Free Light / Dark Mode:** Inline bootstrap script sets `data-theme` and `.dark` before first paint using `localStorage` or `prefers-color-scheme`.
-- **Route-Level Code Splitting:** `AnalyticsDashboard` and Recharts load lazily as a separate chunk, keeping initial page loads fast.
-- **Accessibility First:** Semantic HTML landmarks, ARIA states (`aria-pressed`, `aria-expanded`, `role="dialog"`, `role="tablist"`), Escape/outside-click handling on modals and dropdowns, keyboard-friendly `<details>` accordions, and responsive mobile navigation.
-- **Polished Error Handling:** Clean, dark-mode-aware 404 and route error boundary powered by `useRouteError()` and `isRouteErrorResponse()`.
+| Area                                 | Capabilities                                                                                                                                                                                                                                | Engineering Highlights                                                                                                                                                                             |
+| :----------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Job Discovery & Filtering**        | Search by title, company, location, category, or skill; filter via category cards, work-mode chips (`Remote`, `Hybrid`, `Onsite`), and job-type select (`Full Time`, `Part Time`, `Contract`); sort by featured, salary asc/desc, or newest | Pure `filterAndSortJobs()` & `getCategoryCounts()` engine (`src/services/jobsFilter.ts`) memoized with `useMemo` and backed by unit tests                                                          |
+| **Official Brand Identity**          | Crisp vector logos for all 14 seed companies (`Google`, `Stripe`, `Vercel`, `Netflix`, `Shopify`, `Figma`, `Canva`, `Airbnb`, `HubSpot`, `Hoichoi`, `Notion`, `Amazon Prime`, `Wise`, `PayPal`)                                             | Self-contained inline SVGs (`src/components/companyLogos.tsx`) with uniform rounded tiles, theme-aware contrast, zero external image CDN fetches, and monogram fallback for custom companies       |
+| **Job Details & Apply Modal**        | Full description, responsibilities, required skills, education, experience, benefits, team size, posted date, contact card, and validated **Apply Now** modal (name, email, portfolio URL, resume file metadata, cover note)                | Handles missing/invalid IDs gracefully with a **Job Not Found** state; prevents duplicate submissions; accessible dialog with Escape/backdrop dismissal                                            |
+| **Application Pipeline & Bookmarks** | Live **Applied** and **Saved** tabs; stage updates (`Applied`, `Interviewing`, `Offer`, `Rejected`); stage pill and work-mode dropdown filters; withdraw & unsave controls; live applied badge count in header                              | Outside-click & Escape handling on dropdowns; persisted cleanly via `JobsContext` with instant toast notifications (`react-hot-toast`)                                                             |
+| **Employer "Post a Job"**            | Publish new roles live with title, company, category, work mode, job type, location, min/max salary (`$K`), experience level, comma-separated skills, description, and contact email                                                        | Form validation (`salaryMax >= salaryMin`, required fields, email pattern); merges seamlessly across Home, Details, and Analytics; supports deleting custom posted jobs                            |
+| **Market Analytics (`/analytics`)**  | 4 KPI cards (`Open Roles`, `Avg. Salary Range`, `Remote & Hybrid %`, `Applied / Saved`) + salary `BarChart`, work-mode donut `PieChart`, supply-vs-applications `RadarChart`, and pipeline progress bars                                    | Route-level `React.lazy()` code splitting keeps Recharts out of the initial bundle; dark/light theme-aware axes, grids, and tooltips                                                               |
+| **Theme & Accessibility**            | Light / Dark theme toggle respecting `prefers-color-scheme` and persisting across sessions                                                                                                                                                  | Inline bootstrap script in `index.html` prevents FOUC; semantic landmarks, ARIA attributes (`aria-pressed`, `aria-expanded`, `role="tablist"`, `role="dialog"`), and native `<details>` accordions |
+| **Portable Backups & Migration**     | Export and import complete workspace state (`applications`, `savedJobIds`, `customJobs`) as JSON                                                                                                                                            | Runtime schema guards inside `src/services/storage.ts`, safe `try/catch` recovery on corrupted storage, and automatic migration from legacy `applied-job` entries                                  |
 
 ---
 
-## Architecture & Data Flow
+## Application Routes
 
-```mermaid
-flowchart LR
-  Seed["public/jobData.json\n(14 curated roles)"] --> Loader["React Router Loaders\n(fetchJson + error guard)"]
-  Storage["localStorage\n(src/services/storage.ts)"] --> JobsCtx["JobsContext\n(useJobs hook)"]
-  ThemePref["OS / localStorage\n(ThemePreference)"] --> ThemeCtx["ThemeContext\n(useTheme hook)"]
+| Route                          | Layout                               | Access | Description                                                                                                                                      |
+| :----------------------------- | :----------------------------------- | :----- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                            | `App` (`Header` + `main` + `Footer`) | Public | Hero overview with live metrics, interactive 4-category grid, search/filter/sort toolbar, and expandable 14-role listing grid                    |
+| `/viewDetails/:id`             | `App`                                | Public | Detailed job breakdown (description, responsibilities, skills, requirements, benefits, sidebar summary), bookmark toggle, and Apply modal        |
+| `/appliedJobs`                 | `App`                                | Public | Application tracker with **Applied** / **Saved** tabs, inline stage selector, work-mode & stage filters, withdraw/unsave, and JSON export/import |
+| `/analytics`                   | `App` (`Suspense` lazy chunk)        | Public | Career & Job Market Analytics dashboard with 4 KPI cards, 3 Recharts visualizations, and pipeline stage progress bars                            |
+| `/statistics`                  | Redirect (`Navigate`)                | Public | Replaces legacy route cleanly with a client-side redirect to `/analytics`                                                                        |
+| `/blog`                        | `App`                                | Public | Engineering Q&A accordion covering Context API, custom hooks, `useRef`, `useMemo`, and portfolio readiness                                       |
+| `*` (unmatched / loader error) | `ErrorPage`                          | Public | Dark-mode-aware 404 and route error boundary powered by `useRouteError()` and `isRouteErrorResponse()`                                           |
 
-  Loader --> Pages["Route Views\n(Home, ViewDetails, AppliedJobs, Blog)"]
-  JobsCtx --> Pages
-  ThemeCtx --> Pages
+---
 
-  JobsCtx --> Filter["Pure Domain Engine\n(src/services/jobsFilter.ts)"]
-  Loader --> Filter
-  Filter --> Pages
-  Filter --> Analytics["AnalyticsDashboard\n(Lazy-Loaded Recharts Chunk)"]
+## Performance & Security Highlights
+
+- **Verified Production Build (`tsc --noEmit && vite build`):** Completed in **`1.66s`** with zero TypeScript errors, zero ESLint errors/warnings, and zero chunk-size warnings.
+- **Route-Level Code Splitting (verified `dist/` output):**
+  - `dist/assets/index-*.js` (initial app bundle): **`441.17 kB`** (`133.26 kB` gzip)
+  - `dist/assets/AnalyticsDashboard-*.js` (lazy-loaded Recharts chunk): **`492.11 kB`** (`135.13 kB` gzip)
+  - `dist/assets/index-*.css` (Tailwind CSS 4 + DaisyUI 5): **`173.36 kB`** (`60.53 kB` gzip)
+  - Self-hosted Manrope font weights (`400`–`800` WOFF2) via `@fontsource/manrope`.
+- **Dependency Security (`npm audit`):** **`found 0 vulnerabilities`** across all production and development dependencies.
+- **HTTP Security Headers (`netlify.toml`):** Sets `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin` on all routes.
+- **Client-Side Validation & Storage Safety:**
+  - `ApplyModal` validates required name and email regex (`/^[^\s@]+@[^\s@]+\.[^\s@]+$/`) before submission and blocks duplicate applications.
+  - `PostJobModal` validates required fields, positive numeric salary bounds, `salaryMax >= salaryMin`, and valid contact email.
+  - `src/services/storage.ts` validates parsed objects, applications, jobs, and stage values at runtime before trusting `localStorage` or imported JSON snapshots.
+- **Zero External Logo Latency:** All 14 company logos render as compact inline SVGs (~6.5 kB gzip total) instead of relying on third-party image hosts.
+
+---
+
+## Tech Stack
+
+- **Core & Routing:** React `19.3.1`, React DOM `19.3.1`, TypeScript `6.0.3` (`strict: true`), React Router DOM `7.18.8`
+- **Styling, Icons & Typography:** Tailwind CSS `4.3.5` (`@tailwindcss/vite`), DaisyUI `5.8.3`, Heroicons `2.2.0`, `@fontsource/manrope` `6.0.0`, custom inline SVGs
+- **Data Visualization & Notifications:** Recharts `3.11.3`, React Hot Toast `2.6.1`
+- **Testing & Code Quality:** Vitest `5.1.2`, Testing Library (`@testing-library/react` `16.3.3`, `@testing-library/jest-dom` `8.0.0`, `@testing-library/user-event` `14.6.15`, `@testing-library/dom` `10.4.2`), jsdom `31.3.0`, ESLint `10.17.0` (`@eslint/js` `10.0.1`, `typescript-eslint` `8.79.0`, `eslint-plugin-react-hooks` `7.1.1`, `eslint-plugin-react-refresh` `0.5.8`), Prettier `3.10.3`
+- **Build, Hosting & CI/CD:** Vite `8.4.6` (`@vitejs/plugin-react` `6.4.0`), GitHub Actions CI, Netlify (Git CD + `netlify.toml`)
+
+---
+
+## Project Structure
+
+```text
+├── .github/
+│   └── workflows/
+│       └── ci.yml                       # GitHub Actions CI (typecheck, lint, format, test, build)
+├── docs/
+│   └── preview.png                      # 1280×900 desktop preview screenshot
+├── public/
+│   ├── _redirects                       # Netlify SPA fallback rewrite rule
+│   ├── favicon.svg                      # Brand vector favicon
+│   ├── Header-image.png                 # Hero banner portrait
+│   ├── jobData.json                     # 14 curated job listings across 4 categories
+│   └── og-image.png                     # 1200×630 Open Graph social preview card
+├── src/
+│   ├── components/
+│   │   ├── __tests__/
+│   │   │   ├── AppFlows.test.tsx        # Integration tests for search, apply, save, post, theme, 404
+│   │   │   └── CompanyBadge.test.tsx    # 15 unit tests for inline SVG logos & monogram fallback
+│   │   ├── AnalyticsDashboard.tsx       # Lazy-loaded Recharts KPI & chart dashboard
+│   │   ├── AppliedJobs.tsx              # Applied/Saved tabs, filters & JSON backup controls
+│   │   ├── AppliedJobsCard.tsx          # Pipeline card with inline hiring-stage selector
+│   │   ├── ApplyModal.tsx               # Validated job application dialog
+│   │   ├── Banner.tsx                   # Hero section with live stats strip
+│   │   ├── Blog.tsx                     # Accessible Engineering Q&A accordion
+│   │   ├── CompanyBadge.tsx             # Uniform rounded logo tile + custom monogram fallback
+│   │   ├── companyLogos.tsx             # 14 self-contained inline SVG company marks
+│   │   ├── Error.tsx                    # 404 & route error boundary component
+│   │   ├── FeaturedJobCard.tsx          # Job card with bookmark, status pills & skill chips
+│   │   ├── FeaturedJobs.tsx             # Search, work-mode chips, type filter, sort & grid
+│   │   ├── Footer.tsx                   # Responsive footer with internal & social links
+│   │   ├── Header.tsx                   # Sticky navbar, theme toggle, badge count & mobile menu
+│   │   ├── Home.tsx                     # Landing page connecting categories & featured jobs
+│   │   ├── JobCategory.tsx              # Interactive 4-category filter grid
+│   │   ├── JobCategoryCard.tsx          # Category button card with role count & avg salary
+│   │   ├── PostJobModal.tsx             # Employer job-publishing dialog
+│   │   ├── ViewDetails.tsx              # Job detail route & Apply modal trigger
+│   │   ├── ViewSingleDetail.tsx         # Role description, skills, requirements & benefits
+│   │   └── ViewSingleDetailsCard.tsx    # Sticky role summary & contact sidebar
+│   ├── context/
+│   │   ├── JobsContext.tsx              # Merged jobs, applications, bookmarks & modals provider
+│   │   ├── JobsContextValue.ts          # JobsContext type definition & createContext
+│   │   ├── ThemeContext.tsx             # Light/Dark mode provider with localStorage sync
+│   │   └── ThemeContextValue.ts         # ThemeContext type definition & createContext
+│   ├── hooks/
+│   │   ├── useJobs.ts                   # Custom hook consuming JobsContext
+│   │   └── useTheme.ts                  # Custom hook consuming ThemeContext
+│   ├── services/
+│   │   ├── __tests__/
+│   │   │   ├── jobsFilter.test.ts       # Unit tests for filtering, sorting & analytics
+│   │   │   └── storage.test.ts          # Unit tests for storage CRUD, migration & backups
+│   │   ├── jobsFilter.ts                # Pure search, filter, sort & analytics calculations
+│   │   └── storage.ts                   # Safe localStorage persistence, schema guards & migration
+│   ├── test/
+│   │   └── setup.ts                     # Vitest jsdom setup & browser API polyfills
+│   ├── types/
+│   │   └── job.ts                       # Shared TypeScript interfaces & union types
+│   ├── App.tsx                          # Root shell, providers, Suspense, Toaster & ScrollRestoration
+│   ├── index.css                        # Tailwind CSS 4, custom dark variant & DaisyUI 5 config
+│   ├── main.tsx                         # Router configuration, font imports & lazy analytics route
+│   └── vite-env.d.ts                    # Vite client module type declarations
+├── .gitignore
+├── .prettierignore
+├── .prettierrc                          # Prettier formatting configuration
+├── eslint.config.js                     # ESLint 10 flat configuration
+├── index.html                           # SEO, Open Graph & flash-free theme bootstrap script
+├── netlify.toml                         # Netlify build, NODE_VERSION, redirects & security headers
+├── package.json
+├── package-lock.json
+├── README.md
+├── tsconfig.json                        # Strict TypeScript compiler configuration
+└── vite.config.ts                       # Vite 8 & Vitest 5 configuration
 ```
 
-- **Strict separation of concerns:** UI components never read or parse `localStorage` directly — all persistence, schema validation, legacy migration, and snapshot import/export live inside [`src/services/storage.ts`](./src/services/storage.ts).
-- **Pure, testable business logic:** Search, filtering, sorting, category aggregation, and analytics calculations live inside [`src/services/jobsFilter.ts`](./src/services/jobsFilter.ts).
-- **Decoupled brand assets:** All 14 inline SVG brand icons live in [`src/components/companyLogos.tsx`](./src/components/companyLogos.tsx) with uniform sizing and automatic monogram fallback via [`src/components/CompanyBadge.tsx`](./src/components/CompanyBadge.tsx).
-
 ---
 
-## Tech Stack & Engineering Decisions
-
-| Layer               | Technology                                       | Why It Was Chosen                                                            |
-| :------------------ | :----------------------------------------------- | :--------------------------------------------------------------------------- |
-| **UI Framework**    | React 19                                         | Modern concurrent rendering with clean component composition                 |
-| **Language**        | TypeScript 6 (`strict: true`)                    | End-to-end type safety across domain models, loaders, contexts, and services |
-| **Routing**         | React Router DOM 7                               | Data loaders, route error boundaries, scroll restoration, and lazy routes    |
-| **Build Tool**      | Vite 8                                           | Near-instant HMR and optimized production chunking                           |
-| **Styling**         | Tailwind CSS 4 (`@tailwindcss/vite`) + DaisyUI 5 | Utility-first styling, class-based dark mode, and accessible UI primitives   |
-| **Icons & Fonts**   | Heroicons 2, Inline SVGs, `@fontsource/manrope`  | Self-hosted typography and zero external image latency                       |
-| **Visualization**   | Recharts 3                                       | Responsive, theme-aware Bar, Pie, and Radar charts                           |
-| **Notifications**   | React Hot Toast 2                                | Lightweight, accessible status feedback for user actions                     |
-| **Testing**         | Vitest 5 + Testing Library + jsdom               | Fast unit and user-flow integration tests matching real interactions         |
-| **Code Quality**    | ESLint 10 (flat config) + Prettier 3             | Enforced formatting, React Hooks rules, and zero-warning builds              |
-| **CI/CD & Hosting** | GitHub Actions + Netlify                         | Automated verification on every push/PR and instant production deploys       |
-
----
-
-## Quality, Performance & Testing Benchmarks
-
-| Metric                                | Result                                                                                     |
-| :------------------------------------ | :----------------------------------------------------------------------------------------- |
-| **Security Audit (`npm audit`)**      | `0 vulnerabilities`                                                                        |
-| **Type Safety (`npm run typecheck`)** | `0 errors` (`strict`, `noUnusedLocals`, `noUnusedParameters`)                              |
-| **Linting (`npm run lint`)**          | `0 errors, 0 warnings`                                                                     |
-| **Automated Tests (`npm test`)**      | `4 test suites / 31 passing tests` (services, logo registry, full user flows)              |
-| **Main App Bundle (gzip)**            | `~133 kB` (`index.js` + `~60.5 kB` CSS + lazy-loaded Recharts chunk)                       |
-| **Analytics Chunk (lazy, gzip)**      | `~135 kB` (loaded only when visiting `/analytics`)                                         |
-| **CI Pipeline**                       | Runs `typecheck`, `lint`, `format:check`, `test`, and `build` on every push & PR           |
-| **Live Production Hosting**           | Auto-deployed via Netlify on `main` using `netlify.toml` (SPA fallback + security headers) |
-
----
-
-## Local Setup & Scripts
+## Local Development Setup
 
 ### Prerequisites
 
-- **Node.js** `20.19+` or `22+` (CI and Netlify build with **Node 22**)
+- **Node.js** `20.19+` or `22+` (CI and Netlify build with **Node.js `22`**)
 - **npm** `10+`
 
-### Quick Start
+### Installation & Run
 
 ```bash
 # 1. Clone the repository
@@ -162,116 +232,54 @@ cd talentHub
 # 2. Install dependencies
 npm install
 
-# 3. Start the development server
+# 3. Start the local development server
 npm run dev
 ```
 
-Open `http://localhost:5173` in your browser.
+Visit `http://localhost:5173` in your browser.
 
-### Available Scripts
+### Build & Verification Commands
 
-| Command                | Description                                            |
-| :--------------------- | :----------------------------------------------------- |
-| `npm run dev`          | Start the Vite local development server                |
-| `npm run typecheck`    | Run strict TypeScript type checking (`tsc --noEmit`)   |
-| `npm run lint`         | Run ESLint across all `.ts` and `.tsx` files           |
-| `npm run format`       | Format source and docs files with Prettier             |
-| `npm run format:check` | Verify Prettier formatting (used in CI)                |
-| `npm test`             | Run all Vitest unit and integration tests once         |
-| `npm run test:watch`   | Run Vitest in interactive watch mode                   |
-| `npm run build`        | Typecheck and build the production bundle into `dist/` |
-| `npm run preview`      | Preview the built `dist/` bundle locally               |
-
----
-
-## Project Structure
-
-```text
-├── .github/
-│   └── workflows/
-│       └── ci.yml                 # GitHub Actions CI (typecheck, lint, format, test, build)
-├── public/
-│   ├── _redirects                 # Netlify SPA fallback rule
-│   ├── favicon.svg                # Brand SVG favicon
-│   ├── Header-image.png           # Hero banner portrait
-│   ├── jobData.json               # 14 curated job listings across 4 categories
-│   └── og-image.png               # 1200x630 Open Graph social preview card
-├── src/
-│   ├── components/
-│   │   ├── __tests__/             # AppFlows & CompanyBadge tests
-│   │   ├── AnalyticsDashboard.tsx # Lazy-loaded Recharts analytics dashboard
-│   │   ├── AppliedJobs.tsx        # Tracker tabs, filters, and JSON export/import
-│   │   ├── AppliedJobsCard.tsx    # Pipeline card with inline stage selector
-│   │   ├── ApplyModal.tsx         # Validated job application modal
-│   │   ├── Banner.tsx             # Hero section with live stats strip
-│   │   ├── Blog.tsx               # Accessible engineering Q&A accordion
-│   │   ├── CompanyBadge.tsx       # Uniform logo tile + custom monogram fallback
-│   │   ├── companyLogos.tsx       # 14 lightweight inline SVG brand marks
-│   │   ├── Error.tsx              # 404 & route error boundary page
-│   │   ├── FeaturedJobCard.tsx    # Job card with bookmark, badges & skill chips
-│   │   ├── FeaturedJobs.tsx       # Search, filter chips, sort & listing grid
-│   │   ├── Footer.tsx             # Responsive footer with social & nav links
-│   │   ├── Header.tsx             # Sticky nav, dark-mode toggle & mobile menu
-│   │   ├── Home.tsx               # Landing view connecting categories & jobs
-│   │   ├── JobCategory.tsx        # Interactive category grid
-│   │   ├── JobCategoryCard.tsx    # Category filter card with live count & avg salary
-│   │   ├── PostJobModal.tsx       # Employer job-publishing modal
-│   │   ├── ViewDetails.tsx        # Role detail route & Apply modal trigger
-│   │   ├── ViewSingleDetail.tsx   # Job body sections (skills, benefits, requirements)
-│   │   └── ViewSingleDetailsCard.tsx # Sticky summary & contact sidebar
-│   ├── context/                   # ThemeContext & JobsContext (+ value modules)
-│   ├── hooks/                     # useTheme & useJobs custom hooks
-│   ├── services/
-│   │   ├── __tests__/             # Unit tests for filtering & storage services
-│   │   ├── jobsFilter.ts          # Search, filter, sort & analytics engine
-│   │   └── storage.ts             # Safe localStorage, migration & backup helpers
-│   ├── test/
-│   │   └── setup.ts               # Vitest jsdom setup & browser polyfills
-│   ├── types/
-│   │   └── job.ts                 # Shared TypeScript domain interfaces
-│   ├── App.tsx                    # Root layout shell & providers
-│   ├── index.css                  # Tailwind CSS 4 + DaisyUI 5 + dark variant
-│   ├── main.tsx                   # Router setup, loaders & lazy routes
-│   └── vite-env.d.ts              # Vite client type declarations
-├── .prettierignore
-├── .prettierrc
-├── eslint.config.js
-├── index.html                     # SEO, Open Graph & flash-free theme script
-├── netlify.toml                   # Build config, SPA redirects & security headers
-├── package.json
-├── tsconfig.json
-└── vite.config.ts                 # Vite + Vitest configuration
+```bash
+npm run typecheck      # Strict TypeScript check (tsc --noEmit)
+npm run lint           # ESLint 10 check across all .ts/.tsx files
+npm run format:check   # Verify Prettier formatting
+npm test               # Run all 4 Vitest suites (31 tests)
+npm run build          # Typecheck + production build into dist/
+npm run preview        # Preview the production dist/ bundle locally
 ```
 
+Additional helper scripts in `package.json`: `npm run format` (auto-format with Prettier) and `npm run test:watch` (interactive Vitest watch mode).
+
+### Environment Variables
+
+No runtime `.env` variables, API keys, or secrets are required to run TalentHub locally (there is no `.env.example` file in this repository). Only the build runtime version is declared in `netlify.toml`:
+
+| Variable       | Description                                                                                                | Example / Default |
+| :------------- | :--------------------------------------------------------------------------------------------------------- | :---------------- |
+| `NODE_VERSION` | Node.js runtime version used by Netlify during production builds (`[build.environment]` in `netlify.toml`) | `22`              |
+
 ---
 
-## Backend-Ready Extension Roadmap
+## CI/CD & Deployment
 
-Because all persistence logic is isolated behind [`src/services/storage.ts`](./src/services/storage.ts), TalentHub can evolve cleanly into a full-stack SaaS platform with minimal UI refactoring:
-
-- Swap `localStorage` calls for a **Supabase / Firebase / REST API** repository with authentication and cross-device syncing.
-- Add **real resume file uploads** (e.g., S3 / Supabase Storage / Netlify Blobs) inside `ApplyModal`.
-- Introduce **role-based dashboards** for recruiters to review incoming candidate pipelines.
-- Add **Playwright E2E tests** alongside the existing Vitest suite in GitHub Actions.
-
----
-
-## Deployment
-
-TalentHub is connected directly to Netlify via Git continuous deployment:
-
-- **Production branch:** `main`
-- **Build command:** `npm run build`
-- **Publish directory:** `dist`
-- **Runtime:** Node.js `22` (configured in [`netlify.toml`](./netlify.toml))
-- **Security headers:** `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`
+- **GitHub Actions CI ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)):**
+  - Triggers automatically on every `push` and `pull_request` targeting `main`.
+  - Runs on `ubuntu-latest` with **Node.js `22`** and npm caching.
+  - Executes `npm ci` → `npm run typecheck` → `npm run lint` → `npm run format:check` → `npm test` → `npm run build`.
+- **Netlify Continuous Deployment ([`netlify.toml`](./netlify.toml)):**
+  - Connected directly to `kamru1i/talentHub` (`main` branch).
+  - Build command: `npm run build` | Publish directory: `dist` | Runtime: `NODE_VERSION = "22"`.
+  - SPA fallback routing configured in both `netlify.toml` (`/* → /index.html 200`) and `public/_redirects`.
+  - Global security headers (`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`) applied to all responses.
+  - Live production URL: **[https://talenthub-careers.netlify.app/](https://talenthub-careers.netlify.app/)**
 
 ---
 
 ## Author
 
-**Kamrul Islam**
+**Kamrul Islam** — Frontend & Full-Stack Developer
 
-- Portfolio: [kamrulislam.me](https://kamrulislam.me)
 - GitHub: [@kamru1i](https://github.com/kamru1i)
+- Portfolio: [kamrulislam.me](https://kamrulislam.me)
 - Live App: [talenthub-careers.netlify.app](https://talenthub-careers.netlify.app/)
